@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #312e81, #581c87);
+    color: white;
+}
+
+.game-container {
+    width: 380px;
+    max-width: 92%;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #cbd5e1;
+    margin-bottom: 22px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px auto;
+}
+
+.cell {
+    height: 90px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.cell:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+button {
+    font-family: inherit;
+}
+
+#restartBtn {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #06b6d4, #8b5cf6);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#restartBtn:hover {
+    transform: scale(1.05);
+}
+
+#status {
+    margin: 15px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@media (max-width: 450px) {
+    .game-container {
+        padding: 25px 18px;
+    }
+
+    .cell {
+        height: 75px;
+        font-size: 32px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
+.score-board {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.score {
+    flex: 1;
+    padding: 12px 5px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.score span {
+    display: block;
+    font-size: 13px;
+    color: #cbd5e1;
+    margin-bottom: 5px;
+}
+
+.score strong {
+    display: block;
+    font-size: 24px;
+}

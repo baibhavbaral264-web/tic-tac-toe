@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Classic Tic-Tac-Toe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>🎮 Tic-Tac-Toe</h1>
+        <p class="subtitle">Classic • Fun • Challenge</p>
+
+        <div class="score">
+            <div class="player-x">
+                <span>Player X</span>
+                <strong id="scoreX">0</strong>
+            </div>
+
+            <div class="player-o">
+                <span>Player O</span>
+                <strong id="scoreO">0</strong>
+            </div>
+        </div>
+
+        <div class="board">
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+        </div>
+        <div class="score-board">
+    <div class="score">
+        <span>Player X</span>
+        <strong id="xScore">0</strong>
+    </div>
+
+    <div class="score">
+        <span>Player O</span>
+        <strong id="oScore">0</strong>
+    </div>
+
+    <div class="score">
+        <span>Draws</span>
+        <strong id="drawScore">0</strong>
+    </div>
+</div>
+
+        <h2 id="status">Player X's Turn</h2>
+
+        <button class="restart" onclick="resetGame()">
+            🔄 Restart Game
+        </button>
+
+        <a class="back" href="../index.html">
+            ← Back to Portfolio
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
